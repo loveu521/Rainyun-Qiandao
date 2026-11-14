@@ -132,3 +132,5 @@ jobs:
           else
             echo "无需保活"
           fi
+
+# schedule re-activation 2026-11-14
