@@ -134,3 +134,5 @@ jobs:
           fi
 
 # schedule re-activation 2026-11-14
+
+# trigger verification after UI enable 2026-11-14
